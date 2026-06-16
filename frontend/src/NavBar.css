@@ -1,0 +1,11 @@
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1200px;margin:0 auto;padding:12px 24px}
+.navbar{display:flex;align-items:center;gap:20px;padding:8px 14px;background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+.navbar .brand{font-weight:700;color:#fff;padding:6px 12px;border-radius:8px}
+.navbar ul{display:flex;gap:12px;margin:0;padding:0;list-style:none}
+.navbar a{padding:8px 12px;color:var(--muted);text-decoration:none;border-radius:8px;font-weight:600}
+.navbar a.active, .navbar a:hover{background:rgba(255,255,255,0.03);color:#fff}
+
+@media (max-width:700px){
+  .nav-wrap{padding:8px}
+  .navbar ul{gap:8px}
+}

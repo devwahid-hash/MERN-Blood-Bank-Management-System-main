@@ -1,0 +1,7 @@
+/* Minimal legacy CSS — most styles now handled by Tailwind */
+/* App.css kept for compatibility with older class references that still appear inline */
+
+.App {
+  min-height: 100vh;
+  background-color: #0a0f1e;
+}
